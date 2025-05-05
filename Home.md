@@ -4,7 +4,6 @@
 
 ### **Estructura de la Wiki (en GitHub Wiki o un archivo `docs/`)**
 
-```markdown
 # 📂 **Wiki del Proyecto: Advanced Text Formatter**
 
 ## 🔧 **Configuración del Entorno**
@@ -63,6 +62,3 @@ python -m unittest discover tests
 💡 **¿Qué función añadiríais vosotros?**  
 
 #Python #Automation #OpenSource"*  
-```
-
----
