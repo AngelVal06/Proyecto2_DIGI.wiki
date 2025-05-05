@@ -58,7 +58,6 @@ python -m unittest discover tests
 - Internacionalización (i18n).  
 - Integración con APIs de traducción.  
 
-🔗 **GitHub**: [Enlace al Repositorio]  
-💡 **¿Qué función añadiríais vosotros?**  
+🔗 **GitHub**: [https://github.com/AngelVal06/Proyecto2_DIGI.git]  
 
 #Python #Automation #OpenSource"*  
