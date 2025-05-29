@@ -1,4 +1,4 @@
-#  Wiki y Devlog para el Proyecto
+#  Wiki 
 
 ## **1. Documentación para Desarrolladores (Wiki)**
 
@@ -41,13 +41,6 @@ python -m unittest discover tests
 
 ---
 
-# **2. Devlog en LinkedIn** *(Ejemplo de publicación)*  
-
-** Título del Post:**  
-*"De Código a Herramienta: Construyendo un Formateador de Texto Universal"*  
-
-** Contenido:**  
-*"Hoy quiero compartir el proceso detrás de mi proyecto **Advanced Text Formatter**, una herramienta para convertir texto entre formatos (como `snake_case`, `HTML`, etc.).  
 
 ###  **Etapas Clave:**  
 1. **Prototipo en TKinter**: Interfaz básica con funciones de formateo.  
