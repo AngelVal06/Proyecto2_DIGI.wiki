@@ -1,8 +1,8 @@
-# ** Wiki y Devlog para el Proyecto**
+#  Wiki y Devlog para el Proyecto
 
 ## **1. Documentación para Desarrolladores (Wiki)**
 
-### **Estructura de la Wiki (en GitHub Wiki o un archivo `docs/`)**
+### **Estructura de la Wiki (en GitHub Wiki o un archivo )**
 
 #  **Wiki del Proyecto: Advanced Text Formatter**
 
@@ -60,4 +60,3 @@ python -m unittest discover tests
 
  **GitHub**: [https://github.com/AngelVal06/Proyecto2_DIGI.git]  
 
-#Python #Automation #OpenSource"*  
